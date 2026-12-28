@@ -20,4 +20,4 @@ Input format: first integer `t` for test cases. Each case starts with `U M`, fol
 ![rank](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/qian77755/set-cover-blitz/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/qian77755/set-cover-blitz/reward.svg)
 
-Competition: https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499
+Competition: [Set Cover Blitz on make.fun](https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499)
