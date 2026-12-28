@@ -15,3 +15,9 @@ python3 main.py < input.txt
 ```
 
 Input format: first integer `t` for test cases. Each case starts with `U M`, followed by `M` sets; each set starts with its size `k`, followed by `k` zero-based element indices. Output is the minimum number of sets for each case, or `-1` if coverage is impossible.
+
+![make.fun](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499.svg)
+![rank](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/qian77755/set-cover-blitz/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499/qian77755/set-cover-blitz/reward.svg)
+
+Competition: https://make.fun/bounty/u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499
